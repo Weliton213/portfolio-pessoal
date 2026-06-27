@@ -1,0 +1,15 @@
+{
+  "name": "portfolio-pessoal",
+  "version": "1.0.0",
+  "description": "Criar uma página de portfólio pessoal simples, usando HTML e CSS, com informações sobre mim, meus projetos e formas de contato.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^8.1.0"
+  }
+}
